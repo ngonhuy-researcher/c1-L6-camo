@@ -1,0 +1,14 @@
+h1 <img src="http://169.254.169.254@example.com/x.png">
+h2 <img src="http://example.com@169.254.169.254/x.png">
+h3 <img src="http://example.com\@169.254.169.254/x.png">
+h4 <img src="http://example.com%00@169.254.169.254/x.png">
+h5 <img src="http://example.com%09@169.254.169.254/x.png">
+h6 <img src="http://169.254.169.254%00.example.com/x.png">
+h7 <img src="http://169.254.169.254:80@example.com/x.png">
+h8 <img src="http://example.com./x.png">
+h9 <img src="http://example。com@169.254.169.254/x.png">
+h10 <img src="http://169.254.169.254%2f.example.com/x.png">
+h11 <img src="http://example.com%2f@169.254.169.254/x.png">
+h12 <img src="http://127.0.0.1:80/x.png">
+h13 <img src="http://localhost/x.png">
+h14 <img src="http://2130706433@example.com/x.png">
