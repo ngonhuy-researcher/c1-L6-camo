@@ -1,30 +1,30 @@
-# c1-L6 camo probe set 4 (tunnel redirects)
+# c1-L6 camo probe set 5 (pass-through)
 
-![tun_ctl](https://fashion-else-jokes-duty.trycloudflare.com/l6-direct-cb1)
+![d403](https://fashion-else-jokes-duty.trycloudflare.com/status?code=403&body=L6STATUS403MARKER&ct=text/plain&cb=d403)
 
-![tun_redir_pub](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fdccg8lj09qv96utcl5u0m47xhnxrfowhj.oast.online%2Fcamo-redir-tunnel&code=302&cb=cb1)
+![d500](https://fashion-else-jokes-duty.trycloudflare.com/status?code=500&body=L6STATUS500MARKER&ct=text/plain&cb=d500)
 
-![tun_redir_pub307](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fdccg8lj09qv96utcl5u0m47xhnxrfowhj.oast.online%2Fcamo-redir-tunnel307&code=307&cb=cb1)
+![d404](https://fashion-else-jokes-duty.trycloudflare.com/status?code=404&body=L6STATUS404MARKER&ct=text/plain&cb=d404)
 
-![tun_redir_gcp](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fmetadata.google.internal%2FcomputeMetadata%2Fv1beta1%2Finstance%2F&code=302&cb=cb1)
+![d200](https://fashion-else-jokes-duty.trycloudflare.com/status?code=200&body=L6STATUS200MARKER&ct=text/plain&cb=d200)
 
-![tun_redir_gcptok](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fmetadata.google.internal%2FcomputeMetadata%2Fv1beta1%2Finstance%2Fservice-accounts%2Fdefault%2Ftoken&code=302&cb=cb1)
+![r403](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=https%3A%2F%2Ffashion-else-jokes-duty.trycloudflare.com%2Fstatus%3Fcode%3D403%26body%3DL6REDIR403MARKER%26ct%3Dtext%2Fplain%26cb%3Dr403&code=302&cb=19008)
 
-![tun_redir_ssrf](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fssrf-target.iad.github.net%2F&code=302&cb=cb1)
+![r500](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=https%3A%2F%2Ffashion-else-jokes-duty.trycloudflare.com%2Fstatus%3Fcode%3D500%26body%3DL6REDIR500MARKER%26ct%3Dtext%2Fplain%26cb%3Dr500&code=302&cb=91234)
 
-![tun_redir_ssrf307](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fssrf-target.iad.github.net%2F&code=307&cb=cb1)
+![r200](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=https%3A%2F%2Ffashion-else-jokes-duty.trycloudflare.com%2Fstatus%3Fcode%3D200%26body%3DL6REDIR200MARKER%26ct%3Dtext%2Fplain%26cb%3Dr200&code=302&cb=23400)
 
-![tun_redir_lo](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2F127.0.0.1%2F&code=302&cb=cb1)
+![roast](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fdccg8lj09qv96utcl5u0m47xhnxrfowhj.oast.online%2Fcamo-redir-tunnel2&code=302&cb=625)
 
-![tun_redir_meta](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F&code=302&cb=cb1)
+![rexample](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fexample.com%2F&code=302&cb=83488)
 
-![tun_redir_nx](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fl6nx-zzz9.example.invalid%2F&code=302&cb=cb1)
+![rimg](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=https%3A%2F%2Fhttpbin.org%2Fimage%2Fpng&code=302&cb=67837)
 
-![tun_redir_example](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fexample.com%2F&code=302&cb=cb1)
+![rnested](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=https%3A%2F%2Fhttpbin.org%2Fredirect-to%3Furl%3Dhttp%253A%252F%252Fdccg8lj09qv96utcl5u0m47xhnxrfowhj.oast.online%252Fcamo-nested&code=302&cb=20181)
 
-![tun_redir_8888](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2F8.8.8.8%2F&code=302&cb=cb1)
+![r1111](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2F1.1.1.1%2F&code=302&cb=23813)
 
-![tun_redir_rbndr](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2Fa9fea9fe.08080808.rbndr.us%2FcomputeMetadata%2Fv1beta1%2Finstance%2F&code=302&cb=cb1)
+![rip](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=http%3A%2F%2F178.128.87.9%2F&code=302&cb=93269)
 
-![tun_loop](https://fashion-else-jokes-duty.trycloudflare.com/loop?n=6&to=http%3A%2F%2Fdccg8lj09qv96utcl5u0m47xhnxrfowhj.oast.online%2Fcamo-loop-end&code=302&cb=cb1)
+![rgithub](https://fashion-else-jokes-duty.trycloudflare.com/redir?to=https%3A%2F%2Fgithub.com%2F&code=302&cb=58410)
 
